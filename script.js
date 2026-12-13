@@ -7,7 +7,7 @@ const portfolioData = {
             title: "Tank Multiplayer (Mobile)",
             brief: `A Multiplayer tank battle game with room creation and joining.
             \nUsing Photon Fusion 2 for networking. `,
-            mainImg: "res\\images\\tank banner.png",
+            mainImg: "res/images/tank_banner.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241260/tank_gameplay_zklhyp.mp4",
             about: "A 3d Multiplayer tank battle game using Photon Fusion 2 for networking. Players can create and join rooms with id. The player with most kills in the end of round will win.",
             details: [
@@ -22,7 +22,7 @@ const portfolioData = {
             id: "p2",
             title: "AI NPC (Desktop)",
             brief: "An interactive AI NPC system featuring local LLM dialogue generation, real-time voice generation, and lip-syncing.",
-            mainImg: "res\\images\\NPC.png",
+            mainImg: "res/images/NPC.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241323/Ai_Npc_kggiqi.mp4",
             about: "This project introduces a fully dynamic interrogation mechanic. Player input is processed by a locally hosted LLaMA model via Ollama, strictly governed by a custom JSON architecture to maintain personality and context. The generated text is then converted into speech in real-time, driving procedural lip-sync animations for a highly immersive, unscripted character interaction.",
             details: [
@@ -44,7 +44,7 @@ const portfolioData = {
             id: "p3",
             title: "Procedural Dungeon Generation (Desktop)",
             brief: "A highly customizable procedural generation system utilizing grid-based logic and the A* algorithm to create infinite, playable environments.",
-            mainImg: "res\\images\\Dungeon banner.png",
+            mainImg: "res/images/Dungeon_banner.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241743/Dungeon_Gen_Video_ifrykt.mp4",
             about: "This Unity procedural generator uses a grid architecture to spawn dimension-bounded rooms. It enforces 'void area' spatial rules to prevent overlapping geometry and intelligently connects corridors via A* pathfinding. The result is a fully navigable, atmospheric dungeon featuring randomized intersections and dynamic door sockets.",
             details: [
@@ -74,7 +74,7 @@ const portfolioData = {
             id: "p4",
             title: "Fun Run (Mobile)",
             brief: "An endless runner game made from scratch.",
-            mainImg: "res\\images\\Fun_Run.png",
+            mainImg: "res/images/Fun_Run.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241251/Fun_Run_mknd77.mp4",
             about: `This project showcases a 3D endless runner game developed entirely from scratch. 
             It features a modular level generation system, optimized player controller, 
@@ -102,7 +102,7 @@ const portfolioData = {
             id: "p5",
             title: "VolleyBall Smash (Desktop)",
             brief: "A fast-paced local multiplayer game built for smooth controls, balanced mechanics, and competitive replayability.",
-            mainImg: "res\\images\\Volleyball.png",
+            mainImg: "res/images/Volleyball.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241258/Volleyball_arnp5n.mp4",
             about: `This project is a local 2-player game with a focus on competitive and responsive gameplay.
             It supports simultaneous input handling on a single device, 
@@ -130,7 +130,7 @@ const portfolioData = {
             id: "p6",
             title: "Ball Maze (Mobile)",
             brief: "2D Ball Maze puzzle game .",
-            mainImg: "res\\images\\BallMaze5.png",
+            mainImg: "res/images/BallMaze5.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241275/Ball_Maze_x05lhm.mp4",
             about: `A 2D gyro-controlled puzzle game inspired by classic ball mechanics, 
             where the objective is to guide balls into the center. It features interactive elements such as locked doors, 
@@ -167,7 +167,7 @@ const portfolioData = {
             id: "p7",
             title: "Tap Blast (Mobile)",
             brief: "A fast-paced 2D tap game focused on reflex, timing, and smooth responsive gameplay.",
-            mainImg: "res\\images\\TapBlast.png",
+            mainImg: "res/images/TapBlast.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241440/2d_Tap_Game_zeawbf.mp4",
             about: `This is a 2D tap-based game built around quick reflexes and simple but addictive mechanics. 
             The core idea is easy to understand, but the challenge ramps up as the pace increases, pushing the player’s timing and focus. 
@@ -198,9 +198,8 @@ const portfolioData = {
         {
             id: "p8",
             title: "Neon Catch (Mobile)",
-            brief: "2d Neon color cube catch game.",
             brief: "A minimalist 2D arcade game focused on quick lane-switching and reflexes.",
-            mainImg: "res\\images\\NeonCatch.png",
+            mainImg: "res/images/NeonCatch.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241258/Neon_Catch_dpo7ms.mp4",
             about: `A fast-paced reflex game where players must quickly react to catch falling cubes. The mechanics are highly stripped down, focusing purely on timing, hand-eye coordination, and beating high scores as the falling speed progressively increases.`,
             details: [
@@ -225,7 +224,7 @@ const portfolioData = {
             id: "p9",
             title: "Ball In Hole (Mobile)",
             brief: "A minimalist 3D puzzle game utilizing gyroscopic controls to navigate a ball through precarious mazes.",
-            mainImg: "res\\images\\Ball_In_Hole.png",
+            mainImg: "res/images/Ball_In_Hole.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241494/Ball_In_Hole_dxu8wv.mp4",
             about: `The core gameplay mechanics involve gyroscopic motion control, 
             requiring players to navigate a ball through intricate 3D environments. 
@@ -251,7 +250,7 @@ const portfolioData = {
             id: "p10",
             title: "Snap Stack (Mobile)",
             brief: "A fast-paced local two-player card game focused on quick reflexes and deck management.",
-            mainImg: "res\\images\\Cardgame.png",
+            mainImg: "res/images/Cardgame.webp",
             videoUrl: "https://res.cloudinary.com/dpxmy2gbf/video/upload/v1773241231/Card_Game_npr9no.mp4",
             about: `Players take turns playing one card at a time into a center pile. 
             If a player throws a card that matches the number of the card played right before it, 
@@ -337,83 +336,31 @@ const portfolioData = {
                 }
             ]
         }
-    
-    // ... end of experience array
-    ],
-    // showcase: [
-    //     // {
-    //     //     category: "Playable Prototypes",
-    //     //     items: [
-    //     //         {
-    //     //             title: "Life Of Shadow",
-    //     //             brief: "Unfinished 3D puzzle game where.",
-    //     //             videoUrl: "YOUR_CLOUDINARY_LINK_HERE.mp4" 
-    //     //         }
-    //     //     ]
-    //     // },
-    //     {
-    //         category: "Animation Rigging and Multiplayer",
-    //         items: [
-    //             {
-    //                 title:"Holding and Switching Guns",
-    //                 brief: "A third person shooter character with Animation Rigging & IK",
-    //                 videoUrl:""
-    //             }
-    //             // {
-    //             //     title: "Inventory Management System",
-    //             //     brief: "Scalable, UI-driven inventory featuring item data persistence and stacking logic.",
-    //             //     videoUrl: "YOUR_CLOUDINARY_LINK_HERE.mp4" 
-    //             // }
-    //             // ,
-    //             // {
-    //             //     title: "IronSource Ad Integration",
-    //             //     brief: "Complete monetization loop featuring banner, interstitial, and reward ads.",
-    //             //     videoUrl: "YOUR_CLOUDINARY_LINK_HERE.mp4" 
-    //             // }
-    //         ]
-    //     },
-    //     {
-    //         category: "3D Modelling & Animation",
-    //         items: [
-    //             {
-    //                 title: "Animation Rigging & IK",
-    //                 brief: "Procedural character movements and realistic joint behaviors built directly in Unity.",
-    //                 videoUrl: "YOUR_CLOUDINARY_LINK_HERE.mp4" 
-    //             },
-    //             {
-    //                 title: "Blender Asset Creation",
-    //                 brief: "Custom low-poly environment assets modelled, UV unwrapped, and textured in Blender.",
-    //                 videoUrl: "YOUR_CLOUDINARY_LINK_HERE.mp4" 
-    //             }
-    //         ]
-    //     }
-    // ]
+    ]
 }; // End of portfolioData
 
-/* --- SHARED: Populate Dropdowns --- */
+/* Placeholder images are skipped so unfinished rows render as clean text-only rows */
+const isPlaceholder = (src) => !src || src.includes('placehold.co');
+
 /* --- SHARED: Populate Dropdowns --- */
 function populateDropdowns() {
     const projDrop = document.getElementById('project-dropdown');
     const expDrop = document.getElementById('experience-dropdown');
+    const isDetailPage = window.location.pathname.includes('detail.html');
 
-    // Helper to create links
     const createLink = (item, type) => {
         const a = document.createElement('a');
         a.className = 'dropdown-item';
         a.textContent = item.title;
-        // Logic: if we are on index, open new tab. If on detail, reload current page
-        const isDetailPage = window.location.pathname.includes('detail.html');
         const targetUrl = `detail.html?type=${type}&id=${item.id}`;
+        a.href = targetUrl;
 
         if (isDetailPage) {
-            a.href = "#";
             a.onclick = (e) => {
                 e.preventDefault();
-                // USE REPLACE INSTEAD OF HREF TO PREVENT HISTORY TREE
+                // replace (not assign) so switching items doesn't build up history
                 window.location.replace(targetUrl);
-            }
-        } else {
-            a.href = targetUrl;
+            };
         }
         return a;
     };
@@ -427,66 +374,29 @@ function initIndexPage() {
     const container = document.getElementById('list-container');
     const tabBtns = document.querySelectorAll('.tab-btn');
 
-function renderList(type) {
-        container.innerHTML = ''; // Clear current
-        
-        // SHOWCASE LOGIC (Categorized Sections + Wide Layout)
-        if (type === 'showcase') {
-            container.classList.add('wide-layout');
-            const categories = portfolioData[type];
+    function renderList(type) {
+        container.innerHTML = '';
 
-            categories.forEach(section => {
-                // 1. Create and append the Section Heading
-                const header = document.createElement('h2');
-                header.className = 'showcase-header';
-                header.textContent = section.category;
-                container.appendChild(header);
-
-                // 2. Loop through and append the items for this section
-                section.items.forEach(item => {
-                    const card = document.createElement('div');
-                    card.className = 'card';
-                    card.style.cursor = 'default';
-                    card.innerHTML = `
-                        <div class="card-img-wrapper">
-                            <video src="${item.videoUrl}" class="card-img" autoplay loop muted playsinline></video>
-                        </div>
-                        <div class="card-content">
-                            <h2>${item.title}</h2>
-                            <br>
-                            <p>${item.brief}</p>
-                        </div>
-                    `;
-                    container.appendChild(card);
-                });
-            });
-        } 
-        // PROJECTS & EXPERIENCE LOGIC (Standard Layout)
-        else {
-            container.classList.remove('wide-layout');
-            const items = portfolioData[type];
-
-            items.forEach(item => {
-                const card = document.createElement('div');
-                card.className = 'card';
-                card.onclick = () => window.location.href = `detail.html?type=${type}&id=${item.id}`;
-                card.innerHTML = `
-                    <div class="card-img-wrapper">
-                        <img src="${item.mainImg}" alt="${item.title}" class="card-img">
-                    </div>
-                    <div class="card-content">
-                        <h2>${item.title}</h2>
-                        <br>
-                        <div class="arrow-indicator">➔</div>
-                        <p>${item.brief}</p>
-                    </div>
-                `;
-                container.appendChild(card);
-            });
-        }
+        portfolioData[type].forEach(item => {
+            const card = document.createElement('a');
+            const hasImg = !isPlaceholder(item.mainImg);
+            card.className = hasImg ? 'card' : 'card no-img';
+            card.href = `detail.html?type=${type}&id=${item.id}`;
+            card.innerHTML = `
+                ${hasImg ? `<div class="card-img-wrapper">
+                    <img src="${item.mainImg}" alt="${item.title}" class="card-img" loading="lazy">
+                </div>` : ''}
+                <div class="card-content">
+                    <h2>${item.title}</h2>
+                    <br>
+                    <div class="arrow-indicator">➔</div>
+                    <p>${item.brief}</p>
+                </div>
+            `;
+            container.appendChild(card);
+        });
     }
 
-    // Tab Switching Logic
     tabBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             tabBtns.forEach(b => b.classList.remove('active'));
@@ -495,56 +405,61 @@ function renderList(type) {
         });
     });
 
-    // Initial Load
     renderList('projects');
 }
 
 /* --- DETAIL PAGE LOGIC --- */
 function initDetailPage() {
-    // 1. Get Query Params from URL (e.g., ?type=projects&id=p1)
+    // Query params, e.g. ?type=projects&id=p1
     const params = new URLSearchParams(window.location.search);
     const type = params.get('type');
     const id = params.get('id');
 
-    if (!type || !id) {
-        document.body.innerHTML = "<h1 style='text-align:center; padding-top:100px;'>404: Content not found</h1>";
+    const item = Array.isArray(portfolioData[type]) && portfolioData[type].find(x => x.id === id);
+    if (!item) {
+        document.getElementById('detail-title').textContent = '404: Content not found';
+        document.title = 'Not found | Mayank Saini';
+        document.querySelectorAll('.detail-header video, .detail-header img, .detail-about').forEach(el => el.remove());
         return;
     }
 
-    // 2. Find Data
-    const item = portfolioData[type].find(x => x.id === id);
-    if (!item) return;
-
-    // 3. Inject Content
+    document.title = `${item.title} | Mayank Saini`;
     document.getElementById('detail-title').textContent = item.title;
     document.getElementById('detail-about-text').textContent = item.about;
 
     const imgElement = document.getElementById('detail-main-img');
     const videoElement = document.getElementById('detail-main-video');
 
-    // Smart logic: If a videoUrl exists, show the video and hide the image.
+    // Show the video when there is one, otherwise the banner image
     if (item.videoUrl) {
         videoElement.src = item.videoUrl;
-        videoElement.style.display = 'block'; // Show video
-        imgElement.style.display = 'none';    // Hide image
+        videoElement.poster = item.mainImg;
+        videoElement.style.display = 'block';
+        imgElement.style.display = 'none';
     } else {
-        // If no videoUrl exists (like in Experiences), show the image and hide the video.
-        imgElement.src = item.mainImg;
-        imgElement.style.display = 'block';   // Show image
-        videoElement.style.display = 'none';  // Hide video
+        videoElement.style.display = 'none';
+        if (isPlaceholder(item.mainImg)) {
+            imgElement.style.display = 'none';
+        } else {
+            imgElement.src = item.mainImg;
+            imgElement.alt = item.title;
+            imgElement.style.display = 'block';
+        }
     }
 
-    // 4. Build Zig-Zag Layout
+    // Zig-zag feature rows
     const zigZagContainer = document.getElementById('zig-zag-content');
     item.details.forEach(detail => {
         const row = document.createElement('div');
         row.className = 'detail-row';
+        const hasImg = !isPlaceholder(detail.img);
+        if (!hasImg) row.classList.add('no-img');
         row.innerHTML = `
-            <img src="${detail.img}" alt="${detail.title}">
+            ${hasImg ? `<img src="${detail.img}" alt="${detail.title}" loading="lazy">` : ''}
             <div class="detail-text">
                 <h3>${detail.title}</h3>
                 <p>${detail.desc}</p>
-                <hr style="width:50px; border:1px solid var(--primary-color); margin-top:10px;">
+                <hr class="detail-divider">
             </div>
         `;
         zigZagContainer.appendChild(row);

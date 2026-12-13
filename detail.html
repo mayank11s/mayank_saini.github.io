@@ -3,38 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Details | Portfolio</title>
-    <link rel="stylesheet" href="style.css?v=aebd549984e375e93be7e1b4d3754598bfa5b657">
+    <title>Project Details | Mayank Saini</title>
+    <meta name="description" content="Project and experience details from Mayank Saini's Unity game developer portfolio.">
+    <meta property="og:image" content="https://mayank11s.github.io/mayank_saini.github.io/res/images/og-image.jpg">
+    <link rel="stylesheet" href="style.css?v=c87b51f5a4887c5261bc971335f935aa81d8c8ac">
 </head>
 <body>
 
     <header>
         <div class="nav-links">
-            <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+            <a href="index.html" class="nav-item">
                 Home
             </a>
             
-            <div class="nav-item">
+            <div class="nav-item" tabindex="0">
                 Projects ▼
                 <div class="dropdown-menu" id="project-dropdown"></div>
             </div>
-            <div class="nav-item">
+            <div class="nav-item" tabindex="0">
                 Experience ▼
                 <div class="dropdown-menu" id="experience-dropdown"></div>
             </div>
         </div>
 
         <div class="social-icons">
-            <a href="https://linkedin.com" target="_blank">in</a>
-            <a href="https://github.com" target="_blank">git</a>
-            <a href="mailto:email@gmail.com" target="_blank">@</a>
+            <a href="https://linkedin.com/in/contact-mayanksaini" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/mayank11s" target="_blank" rel="noopener" aria-label="GitHub">git</a>
+            <a href="mailto:mayank1175s@gmail.com" aria-label="Email">@</a>
         </div>
     </header>
 
     <div class="detail-header">
         <h1 id="detail-title">Loading...</h1>
-        <video id="detail-main-video" class="main-project-img" controls autoplay loop muted style="display: none;"></video>
-        <img id="detail-main-img" class="main-project-img" src="" alt="Project Image">
+        <video id="detail-main-video" class="main-project-img" controls autoplay loop muted playsinline preload="metadata" style="display: none;"></video>
+        <img id="detail-main-img" class="main-project-img" alt="Project image" style="display: none;">
     </div>
 
     <div class="detail-about" id="detail-about-text">
