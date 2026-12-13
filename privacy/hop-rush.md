@@ -1,5 +1,5 @@
 ---
-title: Hop Rush
+title: Hop Rush: 3D Platform Jumper
 updated: 2026-12-13
 highlights:
 - 🕶️ | Anonymous by default | No name, email, phone or password. You are signed in with a random anonymous ID.
@@ -8,7 +8,7 @@ highlights:
 - 🧒 | Not for children | Hop Rush is not directed at children under 13.
 ---
 
-This Privacy Policy explains what information the mobile game **Hop Rush** (the "Game") collects, how it is used, and what choices you have. The Game is published by **{{DEVELOPER}}** ("we", "us", "our"). You can contact us at **{{EMAIL}}**.
+This Privacy Policy explains what information the mobile game **Hop Rush: 3D Platform Jumper** (the "Game") collects, how it is used, and what choices you have. The Game is published by **{{DEVELOPER}}** ("we", "us", "our"). You can contact us at **{{EMAIL}}**.
 
 By installing and playing the Game you agree to the practices described here. If you do not agree, please do not use the Game.
 
